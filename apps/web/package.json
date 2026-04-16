@@ -1,0 +1,15 @@
+{
+  "name": "@eileithyia/web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "ulimit -n 65536; next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}

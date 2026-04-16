@@ -1,0 +1,308 @@
+:root {
+  --bg: #f8f8fb;
+  --card: #ffffff;
+  --text: #1d1d24;
+  --muted: #5a5a72;
+  --accent: #a775ff;
+  --cyan: #91ebff;
+  --ok: #1f9254;
+  --warn: #e97e00;
+  --danger: #cf2543;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 10% 20%, rgba(145, 235, 255, 0.35), transparent 35%),
+    radial-gradient(circle at 90% 0%, rgba(167, 117, 255, 0.28), transparent 30%), var(--bg);
+}
+
+.page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.page--wide {
+  max-width: 1400px;
+}
+
+.topnav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.topnav a {
+  text-decoration: none;
+  color: #4f5472;
+  background: #eef2ff;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.topnav a.active {
+  color: #ffffff;
+  background: linear-gradient(90deg, var(--accent), #8bcfff);
+}
+
+.hero {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.logo {
+  width: 88px;
+  height: 88px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+p {
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.grid.wide {
+  margin-bottom: 22px;
+}
+
+.grid.three {
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 22px;
+}
+
+.grid.four {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin: 10px 0 26px;
+}
+
+.architecture {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: stretch;
+}
+
+.panel h2 {
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.panel ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.panel li {
+  margin-bottom: 8px;
+}
+
+.chart {
+  width: 100%;
+  height: 90px;
+  margin-top: 8px;
+  background: #f7faff;
+  border-radius: 12px;
+  border: 1px solid #e1ecff;
+}
+
+.lineBase {
+  fill: none;
+  stroke: #63c8e8;
+  stroke-width: 2;
+}
+
+.lineRisk {
+  fill: none;
+  stroke: #d26cd7;
+  stroke-width: 2.3;
+}
+
+.threshold {
+  stroke: #ff9e4f;
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.caption {
+  font-size: 0.88rem;
+  margin-top: 8px;
+}
+
+.planList {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.planList li {
+  margin-bottom: 8px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 8px 28px rgba(48, 48, 77, 0.08);
+  overflow: hidden;
+}
+
+.scoreValue {
+  font-size: 4rem;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.scoreValue.stable {
+  color: var(--ok);
+}
+.scoreValue.moderate {
+  color: var(--warn);
+}
+.scoreValue.high,
+.scoreValue.critical {
+  color: var(--danger);
+}
+
+.severity {
+  font-weight: 600;
+}
+
+.alert {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.ok {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+.controls {
+  margin-top: 16px;
+}
+
+.triage {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  table-layout: fixed;
+}
+
+.triage th,
+.triage td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #eaecf7;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.triage th {
+  color: #555d82;
+}
+
+.triageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.triageActions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.noteInput {
+  width: 100%;
+  min-width: 180px;
+  padding: 9px 10px;
+  border: 1px solid #d5daef;
+  border-radius: 10px;
+  font: inherit;
+}
+
+.triageActions .noteInput {
+  flex: 1;
+}
+
+.resolveToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: #4a5072;
+}
+
+.resolvedRow {
+  opacity: 0.55;
+  background: #f7f8fe;
+}
+
+.kpi span {
+  color: #63658a;
+  font-size: 0.88rem;
+}
+
+.kpi strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 2rem;
+  color: #222333;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: linear-gradient(90deg, var(--accent), #8bcfff);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.reset {
+  background: #2c2c37;
+}
+
+@media (max-width: 800px) {
+  .architecture,
+  .grid,
+  .grid.three,
+  .grid.four {
+    grid-template-columns: 1fr;
+  }
+}

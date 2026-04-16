@@ -1,0 +1,10 @@
+{
+  "name": "eileithyia-demo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "install:all": "npm --prefix apps/web install && npm --prefix apps/mobile install",
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:mobile": "npm --prefix apps/mobile run start"
+  }
+}
